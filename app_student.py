@@ -25,6 +25,15 @@ Static Analysis Tools Used:
 """
 
 # TODO: Import the logging module
+import logging
+
+logging.basicConfig(
+    level=logging.INFO,
+    filename = 'Troubleshooting_011875997.log',
+    format= '%(asctime)s - %(levelname)s <-> %(message)s',
+    datefmt='%Y-%m-%d %H:%M:%S'
+
+)
 from flask import Flask, render_template, request, jsonify, flash, redirect, url_for
 
 app = Flask(__name__)
